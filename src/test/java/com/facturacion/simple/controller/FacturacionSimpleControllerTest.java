@@ -45,33 +45,4 @@ public class FacturacionSimpleControllerTest {
         authService.registerUser(user);
         return authService.login("testuser", "password123");
     }
-//
-//    @Test
-//    void shouldReturnForbiddenWhenAccessingProtectedEndpointWithoutToken() throws Exception {
-//        mockMvc.perform(get("/api/books"))
-//                .andExpect(status().isForbidden());
-//    }
-//
-//    @Test
-//    void shouldCreateBookWhenValidRequestAndToken() throws Exception {
-//        String token = obtainJwtToken();
-//
-//        String bookJson = "{\"title\":\"El Quijote\",\"author\":\"Cervantes\",\"isbn\":\"12345\"}";
-//
-//        mockMvc.perform(post("/api/books")
-//                        .header("Authorization", "Bearer " + token)
-//                        .contentType(MediaType.APPLICATION_JSON)
-//                        .content(bookJson))
-//                .andExpect(status().isOk())
-//                .andExpect(jsonPath("$.title", is("El Quijote")));
-//    }
-//
-//    @Test
-//    void shouldReturnBooksWhenValidToken() throws Exception {
-//        String token = obtainJwtToken();
-//
-//        mockMvc.perform(get("/api/books")
-//                        .header("Authorization", "Bearer " + token))
-//                .andExpect(status().isOk());
-//    }
 }
